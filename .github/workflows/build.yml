@@ -27,7 +27,7 @@ jobs:
     runs-on: ${{ matrix.os }}
 
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
         submodules: recursive
 
@@ -62,7 +62,7 @@ jobs:
       run: cmake --build . --config $env:BUILD_TYPE
 
     - name: Save cblite binary
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
       with:
         name: cblite-${{ matrix.os }}-${{ matrix.version }}
         path: ${{github.workspace}}/cblite/build/cblite*
@@ -80,7 +80,7 @@ jobs:
     runs-on: ${{ matrix.os }}
 
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
         submodules: recursive
 
@@ -103,7 +103,7 @@ jobs:
       run: cmake --build . --config $env:BUILD_TYPE --target cbl-log
 
     - name: Save cbl-log binary
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
       with:
         name: cbl-log-${{ matrix.os }}-${{ matrix.version }}
         path: ${{github.workspace}}/cbl-log/build/cbl-log*
