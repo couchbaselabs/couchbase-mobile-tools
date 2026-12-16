@@ -18,6 +18,12 @@
       "mauiVersion": "10.0.204.1",
       "runtime": "8.0",
       "developerDir": "/Applications/Xcode-26.4.1.app/Contents/Developer"
+    },
+    "11.0": {
+      "sdk": "11.0.1xx",
+      "mauiVersion": "11.0.101.1",
+      "runtime": "10.0",
+      "developerDir": "/Applications/Xcode-27.2.0.app/Contents/Developer"
     }
   },
   "devices": {
